@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+        <%= siteTitle %>
+    </title>
+    <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav">
+            <a href="#home" class="logo">
+                <%= siteTitle %>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero section" id="home">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <p class="tag">PROFESSIONAL • MODERN • RESPONSIVE</p>
+                <h1>
+                    <%= heroTitle %>
+                </h1>
+                <p class="hero-text">
+                    <%= heroText %>
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary">Explore Services</a>
+                    <a href="#contact" class="btn btn-secondary">Get Started</a>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="card-box">
+                    <h3>Strategy First</h3>
+                    <p>Strong structure, clean visuals, and better user experience from the start.</p>
+                </div>
+                <div class="card-box">
+                    <h3>Modern Design</h3>
+                    <p>Professional layouts inspired by high-end agency and startup landing pages.</p>
+                </div>
+                <div class="card-box">
+                    <h3>Easy to Reuse</h3>
+                    <p>A flexible template you can quickly turn into a portfolio, business site, or app homepage.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section light-section" id="services">
+        <div class="container">
+            <div class="section-heading">
+                <p class="tag">SERVICES</p>
+                <h2>Everything You Need in One Page</h2>
+                <p>
+                    This layout is designed to give your future projects a polished, professional base.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Web Design</h3>
+                    <p>Elegant design systems with strong typography, spacing, and clean structure.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Development</h3>
+                    <p>Built with EJS, CSS, and JavaScript so you can expand it into a full project later.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Brand Presence</h3>
+                    <p>Create a strong first impression with a layout that feels confident and modern.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+        <div class="container about-grid">
+            <div>
+                <p class="tag">ABOUT</p>
+                <h2>Designed for Growth</h2>
+                <p>
+                    This template uses a clear visual hierarchy, section spacing, and smooth scroll navigation
+                    to create the kind of professional single-page experience common in modern digital agencies,
+                    startups, and service-based businesses.
+                </p>
+                <p>
+                    It is intentionally simple to customize while still looking refined and premium.
+                </p>
+            </div>
+
+            <div class="about-stats">
+                <div class="stat-card">
+                    <h3>01</h3>
+                    <p>Clean hero section with strong CTA</p>
+                </div>
+                <div class="stat-card">
+                    <h3>02</h3>
+                    <p>Scroll-based navigation and active links</p>
+                </div>
+                <div class="stat-card">
+                    <h3>03</h3>
+                    <p>Reusable structure for future projects</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section light-section" id="testimonials">
+        <div class="container">
+            <div class="section-heading">
+                <p class="tag">TESTIMONIALS</p>
+                <h2>What a Section Like This Can Do</h2>
+                <p>Use this area later for real reviews, partner quotes, or project highlights.</p>
+            </div>
+
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p>
+                        “A polished layout like this instantly makes a project feel more credible and complete.”
+                    </p>
+                    <span>— Client Example</span>
+                </div>
+                <div class="testimonial-card">
+                    <p>
+                        “The structure is simple, clean, and easy to adapt into a real business website.”
+                    </p>
+                    <span>— Startup Example</span>
+                </div>
+                <div class="testimonial-card">
+                    <p>
+                        “This kind of one-page design works well for services, portfolios, and landing pages.”
+                    </p>
+                    <span>— Agency Example</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+        <div class="container contact-box">
+            <div>
+                <p class="tag">CONTACT</p>
+                <h2>Let’s Build Something Strong</h2>
+                <p>Replace this content with your own email, form, or call-to-action later.</p>
+            </div>
+
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" />
+                <input type="email" placeholder="Your Email" />
+                <textarea placeholder="Your Message"></textarea>
+                <button type="button" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>© 2026 <%= siteTitle %>. All rights reserved.</p>
+            <a href="#home">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+</body>
+
+</html>
